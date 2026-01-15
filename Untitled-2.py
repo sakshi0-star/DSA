@@ -1,0 +1,12 @@
+class Solution():
+    def reverse_Array(self, s):
+        left =0
+        right = len(s)-1
+
+        while left<right:
+            s[left],s[right] = s[right],s[left]
+            left +=1
+            right -=1
+s = ["h","e","l","l","o"]
+Solution().reverse_Array(s)
+print (s)
